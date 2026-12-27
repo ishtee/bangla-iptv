@@ -3,24 +3,12 @@
 <channel id="AnandaTV.bd"><display-name>Ananda TV</display-name></channel>
 <channel id="BoishakhiTV.bd"><display-name>Boishakhi TV</display-name></channel>
 <channel id="ChannelS.bd"><display-name>Channel S</display-name></channel>
+<channel id="EkusheyTV.bd"><display-name>Ekushey TV</display-name></channel>
 <channel id="GaziTV.bd"><display-name>Gazi TV</display-name></channel>
 <channel id="MovieBangla.bd"><display-name>Movie Bangla</display-name></channel>
 <channel id="MyTV.bd"><display-name>My TV</display-name></channel>
 <channel id="News21BanglaTV.bd"><display-name>News 21 Bangla TV</display-name></channel>
 <channel id="RajdhaniTV.bd"><display-name>Rajdhani TV</display-name></channel>
-<channel id="RTV.bd"><display-name>RTV</display-name></channel>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
@@ -33,18 +21,18 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="AnandaTV.bd"><title>Ananda TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
@@ -57,18 +45,18 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="BoishakhiTV.bd"><title>Boishakhi TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
@@ -81,18 +69,42 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="ChannelS.bd"><title>Channel S Live</title></programme>
+<programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228090000 +0000" stop="20261228110000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="EkusheyTV.bd"><title>Ekushey TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
@@ -105,18 +117,18 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="GaziTV.bd"><title>Gazi TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
@@ -129,18 +141,18 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="MovieBangla.bd"><title>Movie Bangla Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
@@ -153,18 +165,18 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="MyTV.bd"><title>My TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
@@ -177,18 +189,18 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="News21BanglaTV.bd"><title>News 21 Bangla TV Live</title></programme>
 <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
 <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
 <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
@@ -201,28 +213,16 @@
 <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
 <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
-<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227030000 +0000" stop="20261227050000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227210000 +0000" stop="20261227230000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228090000 +0000" stop="20261228110000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
-<programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="RTV.bd"><title>RTV Live</title></programme>
+<programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
+<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="RajdhaniTV.bd"><title>Rajdhani TV Live</title></programme>
 </tv>
